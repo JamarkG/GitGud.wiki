@@ -16,7 +16,7 @@
 | textField   | text      | not null              |
 * userId references Users table
 
-## TopicFollows (BONUS)
+## topicsFollows (BONUS)
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |

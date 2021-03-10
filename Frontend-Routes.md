@@ -38,11 +38,17 @@ This page displays individual posts with associated comments, as well as a navig
 * PUT api/comments/:id
 * PUT /posts/:id
 
-## /search
+## /search?=<term/post/topic>
 
-This page will display the search results based on what the user searched
+This page will display the search results based on what the user searched, which could be a post or a topic.
 
-* GET /search
+* GET /search?=anyterm
+ * Will show search results showing a list of data including this term in their name, title, body
+* GET /search?=post
+ * Will show search results showing a list of data including this post -- ?
+*GET /search?=topic
+ * Will show search results showing a list of data including this topic in their name
+
 
 
 

@@ -3,10 +3,14 @@
 ### Description
 
 ***
-* The app is a question-and-answer website for all things gaming. Users can share tips and tricks on 
-videogames, ask questions and discuss topics related to gaming. Users will also be able to customize their feed based on the topics they follow.
+* The app is a question-and-answer website for all things gaming. Users can post questions for other users to respond to, share tips and tricks, and discuss topics related to gaming. Users can register and login or use the demo account. When logged in, users can search for anything in the search bar, search for posts associated with pre-defined topics, as well as create a post or comment. Users can also edit their profile information.
 
 ### How to start a development environment
+* Clone project
+* npm install
+* Generate & add .env SessionSecret
+* npm start
+* Visit localhost:8080/
 
 ***
 
@@ -144,3 +148,4 @@ videogames, ask questions and discuss topics related to gaming. Users will also 
     }
   })
 );`
+

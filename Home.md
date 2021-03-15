@@ -35,20 +35,15 @@
 ***
 
 ### Discussion of two features that show off the team's technical abilities
-* Feature #1: 
-** API:
-* Feature #2:
-** Sequelize Database Querying. We used logical combinations, filters, and operator aliases to deliver a seamless database interaction.
+* Feature #1: API:
+* Feature #2: Sequelize Database Querying: We used logical combinations, filters, and operator aliases to deliver a seamless database interaction.
 
 ***
 
 ### Discussion of both challenges faced and the way the team solved them
-* Challenge #1:
-** Complex CSS. We should have planned further in advance how to organize all of our CSS into different files, as right now we have one with ~700 lines.
-* Challenge #2: 
-** API. Working with APIs is difficult, and we had a learning curve.
-* Challenge #3:
-** Complex database querying. We ran into syntax challenges and confusion around join tables.
+* Challenge #1: Complex CSS. We should have planned further in advance how to organize all of our CSS into different files, as right now we have one with ~700 lines.
+* Challenge #2: API. Working with APIs is difficult, and we had a learning curve.
+* Challenge #3: Complex database querying. We ran into syntax challenges and confusion around join tables.
 
 ***
 
@@ -148,4 +143,4 @@
     }
   })
 );`
-
+`
